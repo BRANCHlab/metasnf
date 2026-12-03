@@ -85,6 +85,7 @@ get_representative_solutions <- function(aris,
         # Subset to just those solutions and ARIs within the MC
         mc_sm <- sol_df[sol_df$"mc" == mc, ]
         mc_ari <- aris[aris$"mc" == mc, ]
+        mc_ari <- mc_ari[, sol_df$"mc" == mc, drop = FALSE]
         mc_ari$"mc" <- NULL
         # The most representative solution based on total ARI within MC
         mc_sm$"total_aris" <- rowSums(mc_ari)
