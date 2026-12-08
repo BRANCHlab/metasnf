@@ -1,3 +1,10 @@
+# metasnf 2.4.0
+
+## Bug fixes
+
+- Corrected `get_representative_solutions()` to evaluate solution ARIs purely within each meta-cluster rather than across the entire solution space
+- Prevent `batch_snf_subsamples()` from running two levels of progressr `p()` calls
+
 # metasnf 2.3.1
 
 ## Improvements

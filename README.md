@@ -4,6 +4,7 @@
 # metaSNF: Meta clustering with Similarity Network Fusion
 
 <!-- badges: start -->
+
 <!-- badges: end -->
 
 ## Brief Overview
@@ -33,7 +34,7 @@ Development versions can be installed from GitHub:
 pak::pak("BRANCHlab/metasnf")
 
 # Install a specific tagged version
-pak::pak("BRANCHlab/metasnf@v2.3.1")
+pak::pak("BRANCHlab/metasnf@v2.4.0")
 ```
 
 ## Quick Start
