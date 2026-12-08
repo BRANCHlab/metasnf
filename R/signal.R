@@ -3,7 +3,7 @@
 #' @keywords internal
 #' @param ... Arbitrary number of strings to be pasted together into error
 #'  message.
-#' @param env 
+#' @param env Environment to evaluate expressions in.
 #' @return Returns no value. Raises an error through cli::cli_abort.
 metasnf_error <- function(..., env = 1) {
     cli::cli_abort(
