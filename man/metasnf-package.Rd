@@ -22,6 +22,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Prashanth S Velayudhan \email{psvelayu@gmail.com}
   \item Xiaoqiao Xu
   \item Prajkta Kallurkar
   \item Ana Patricia Balbon

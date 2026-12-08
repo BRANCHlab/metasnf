@@ -34,7 +34,6 @@ Description: Framework to facilitate patient subtyping with similarity network f
 License: GPL (>= 3)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
 Imports:
     cli,
     cluster,
@@ -74,3 +73,4 @@ LazyData: true
 VignetteBuilder: knitr
 URL: https://branchlab.github.io/metasnf/, https://github.com/BRANCHlab/metasnf/
 BugReports: https://github.com/BRANCHlab/metasnf/issues
+Config/roxygen2/version: 8.1.2

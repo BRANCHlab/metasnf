@@ -260,8 +260,10 @@ export(uids)
 export(validate_solutions_df)
 export(var_manhattan_plot)
 export(weights_matrix)
-importFrom(data.table,":=")
-importFrom(data.table,as.data.table)
-importFrom(data.table,setkey)
-importFrom(data.table,setnames)
+importFrom(data.table,
+  ":=",
+  as.data.table,
+  setkey,
+  setnames
+)
 importFrom(progressr,with_progress)

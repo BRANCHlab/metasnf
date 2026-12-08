@@ -10,7 +10,7 @@ metasnf_error(..., env = 1)
 \item{...}{Arbitrary number of strings to be pasted together into error
 message.}
 
-\item{env}{}
+\item{env}{Environment to evaluate expressions in.}
 }
 \value{
 Returns no value. Raises an error through cli::cli_abort.
