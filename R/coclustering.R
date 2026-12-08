@@ -144,13 +144,13 @@ batch_snf_subsamples <- function(dl_subsamples,
     }
     subsample_sol_dfs <- apply_fn(
         function(x, dir_name, p) {
-            sol_df <- batch_snf(
+            sol_df <- progressr::without_progress(batch_snf(
                 x,
                 sc = sc,
                 processes = 1,
                 return_sim_mats = return_sim_mats,
                 sim_mats_dir = dir_name
-            )
+            ))
             p()
             return(sol_df)
         },
