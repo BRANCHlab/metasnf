@@ -338,8 +338,9 @@ spectral-clustering derived solutions end up clustering together (see
 Then take the corresponding affinity matrices and go through the dbscan
 clustering process manually.
 
-Based on [`?dbscan`](https://rdrr.io/pkg/dbscan/man/dbscan.html), it
-looks like the function can accept precomputed distance matrices
+Based on
+[`?dbscan`](https://michael.hahsler.net/dbscan/reference/dbscan.html),
+it looks like the function can accept precomputed distance matrices
 (instead of `precomputed_nn_object`s) as long as they actually are
 `dist` objects (which can be done using the
 [`as.dist()`](https://rdrr.io/r/stats/dist.html) function). There are

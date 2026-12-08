@@ -16,6 +16,8 @@ metasnf_error(..., env = 1)
 
 - env:
 
+  Environment to evaluate expressions in.
+
 ## Value
 
 Returns no value. Raises an error through cli::cli_abort.

@@ -44,6 +44,8 @@ Useful links:
 
 Authors:
 
+- Prashanth S Velayudhan <psvelayu@gmail.com>
+
 - Xiaoqiao Xu
 
 - Prajkta Kallurkar

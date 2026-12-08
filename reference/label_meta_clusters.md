@@ -65,7 +65,7 @@ A solutions data frame with a populated "meta_clusters" attribute.
     sol_df
 #> 20 cluster solutions of 100 observations:
 #> solution nclust mc uid_NDAR_INV0567T2Y9 uid_NDAR_INV0IZ157F8 
-#> 8;5;250m 1     1      8 NA                       5                    2 
+#> 8;5;250m 1     1      8 NA                       6                    3 
 #> 8;5;250m 2     2      4 NA                       1                    3 
 #> 8;5;250m 3     3      2 NA                       2                    1 
 #> 8;5;250m 4     4      2 NA                       2                    1 
@@ -109,15 +109,15 @@ A solutions data frame with a populated "meta_clusters" attribute.
     mc_sol_df
 #> 20 cluster solutions of 100 observations:
 #> solution nclust mc uid_NDAR_INV0567T2Y9 uid_NDAR_INV0IZ157F8 
-#> 8;5;250m 1     1      8 C                        5                    2 
-#> 8;5;250m 2     2      4 C                        1                    3 
+#> 8;5;250m 1     1      8 D                        6                    3 
+#> 8;5;250m 2     2      4 B                        1                    3 
 #> 8;5;250m 3     3      2 A                        2                    1 
 #> 8;5;250m 4     4      2 A                        2                    1 
-#> 8;5;250m 5     5      3 B                        3                    1 
+#> 8;5;250m 5     5      3 C                        3                    1 
 #> 8;5;250m 6     6      2 A                        2                    1 
-#> 8;5;250m 7     7      4 D                        1                    2 
-#> 8;5;250m 8     8      6 C                        5                    4 
-#> 8;5;250m 9     9      2 B                        1                    2 
+#> 8;5;250m 7     7      4 C                        1                    2 
+#> 8;5;250m 8     8      6 D                        5                    4 
+#> 8;5;250m 9     9      2 D                        1                    2 
 #> 8;5;250m 0    10      2 A                        2                    1 
 #> 8;5;246m  ℹ 10  or ws 
 #> 8;5;246m  ℹ 98  or riables: uid_NDAR_INV0J4PYA5F <dbl>, uid_NDAR_INV10OMKVLE <dbl>, 

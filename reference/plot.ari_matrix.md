@@ -114,7 +114,7 @@ cluster solutions of the provided solutions data frame.
     sol_df
 #> 20 cluster solutions of 100 observations:
 #> solution nclust mc uid_NDAR_INV0567T2Y9 uid_NDAR_INV0IZ157F8 
-#> 8;5;250m 1     1      8 NA                       5                    2 
+#> 8;5;250m 1     1      8 NA                       6                    3 
 #> 8;5;250m 2     2      4 NA                       1                    3 
 #> 8;5;250m 3     3      2 NA                       2                    1 
 #> 8;5;250m 4     4      2 NA                       2                    1 

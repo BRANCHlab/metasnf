@@ -373,7 +373,7 @@ euclidean_distance
 #>     distance_matrix <- as.matrix(stats::dist(weighted_df, method = "euclidean"))
 #>     return(distance_matrix)
 #> }
-#> <bytecode: 0x55e91d904570>
+#> <bytecode: 0x5747a36dfb58>
 #> <environment: namespace:metasnf>
 ```
 
